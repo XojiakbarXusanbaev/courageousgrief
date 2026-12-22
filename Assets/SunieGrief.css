@@ -44,11 +44,11 @@ div.back{
   line-height: 120px;
   border-radius: 50px;
   color: #09A66D;
-  background-image:url(../Images/Minecraft\ screenshot\ by\ me\ [4K].jpg);
+  background-image:url(./images/Minecraft\ screenshot\ by\ me\ [4K].jpg);
   background-size:auto auto;
 }
 div.zvanie{
-  background-image:url(../Images/Login\ boy.png);
+  background-image:url(./images/Login\ boy.png);
   background-size:300px;
   background-repeat: no-repeat;
   padding: 70px 300px;
@@ -85,7 +85,7 @@ div.zvanie{
   transform: translateY(0); 
 }
 .Sozdateli{
-  background-image:url(../Images/About\ boy.png);
+  background-image:url(./images/About\ boy.png);
   background-size:300px;
   background-repeat: no-repeat;
   justify-content: space-between;
@@ -109,7 +109,7 @@ html{
 .iron{
   width: 200px;
   height: 200px;
-  background-image:url(../Images/Iron\ donate.png);
+  background-image:url(./images/Iron\ donate.png);
   background-size:200px;
   border-radius: 14px;
   padding: 3px 0px 0px 10px;
@@ -119,7 +119,7 @@ html{
 .tiger{
   width: 200px;
   height: 200px;
-  background-image:url(../Images/Tiger\ donate.jpg);
+  background-image:url(./images/Tiger\ donate.jpg);
   background-size:200px;
   border-radius: 14px;
   padding: 3px 0px 0px 10px;
@@ -129,7 +129,7 @@ html{
 .lion{
   width: 200px;
   height: 200px;
-  background-image:url(../Images/Lion\ donate.jpg);
+  background-image:url(./images/Lion\ donate.jpg);
   background-size:200px;
   border-radius: 14px;
   display: inline-block;
@@ -138,7 +138,7 @@ html{
 .puma{
   width: 200px;
   height: 200px;
-  background-image:url(../Images/Puma\ donate.jpg);
+  background-image:url(./images/Puma\ donate.jpg);
   background-size:200px;
   border-radius: 14px;
   display: inline-block;
@@ -148,7 +148,7 @@ html{
 .Bird{
   width: 200px;
   height: 200px;
-  background-image:url(../Images/Bird\ donate.jpg);
+  background-image:url(./images/Bird\ donate.jpg);
   background-size:200px;
   border-radius: 14px;
   display: inline-block;
